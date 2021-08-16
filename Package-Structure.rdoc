@@ -27,16 +27,20 @@
     │   │               │   │   ├── consumer
     │   │               │   │   │   ├── api
     │   │               │   │   │   ├── application
+    │   │               │   │   │   ├── entity
     │   │               │   │   │   └── dto
     │   │               │   │   ├── merchant
     │   │               │   │   │   ├── api
     │   │               │   │   │   ├── application
+    │   │               │   │   │   ├── entity
     │   │               │   │   │   └── dto
     │   │               │   │   ├── rider
     │   │               │   │   │   ├── api
     │   │               │   │   │   ├── application
+    │   │               │   │   │   ├── entity
     │   │               │   │   │   └── dto
     │   │               │   │   └── common
+    │   │               │   │       ├── entity
     │   │               │   │       ├── domain
     │   │               │   │       ├── mapper
     │   │               │   │       └── exception
