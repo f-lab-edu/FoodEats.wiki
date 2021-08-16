@@ -1,0 +1,68 @@
+
+    ├── main
+    │   ├── java
+    │   │   └── com
+    │   │       └── flab
+    │   │           └── foodeats
+    │   │               ├── domain
+    │   │               │   ├── user
+    │   │               │   │   ├── consumer
+    │   │               │   │   │   ├── api
+    │   │               │   │   │   ├── application
+    │   │               │   │   │   └── dto
+    │   │               │   │   ├── merchant
+    │   │               │   │   │   ├── api
+    │   │               │   │   │   ├── application
+    │   │               │   │   │   └── dto
+    │   │               │   │   ├── rider
+    │   │               │   │   │   ├── api
+    │   │               │   │   │   ├── application
+    │   │               │   │   │   └── dto
+    │   │               │   │   └── common
+    │   │               │   │       ├── domain
+    │   │               │   │       ├── mapper
+    │   │               │   │       └── exception
+    │   │               │   ├── shop
+    │   │               │   │   ├── api            (controller)
+    │   │               │   │   ├── application    (service)
+    │   │               │   │   ├── domain         (entity / Enum)
+    │   │               │   │   ├── mapper         (mapper)
+    │   │               │   │   ├── dto            (dto)
+    │   │               │   │   └── exception      (errorcheck or erroradvice or errorcode)
+    │   │               │   ├── search
+    │   │               │   │   ├── api
+    │   │               │   │   ├── application
+    │   │               │   │   ├── domain
+    │   │               │   │   ├── mapper
+    │   │               │   │   ├── dto
+    │   │               │   │   └── exception
+    │   │               │   ├── menu
+    │   │               │   ├── order
+    │   │               │   │
+    │   │               │   │
+    │   │               │   └── **model (미정)**
+    │   │               │       ├── Address.java
+    │   │               │       ├── Email.java
+    │   │               │       └── Name.java
+    │   │               ├── global
+    │   │               │   ├── common
+    │   │               │   │   ├── request
+    │   │               │   │   └── ApiResponse
+    │   │               │   ├── config
+    │   │               │   │   ├── WebConfig.class
+    │   │               │   │   ├── SecurityConfig.class
+    │   │               │   │   ├── resttemplate
+    │   │               │   │   └── security
+    │   │               │   ├── error
+    │   │               │   │   ├── ErrorResponse.java
+    │   │               │   │   ├── GlobalExceptionHandler.java
+    │   │               │   │   └── exception
+    │   │               │   └── util
+    │   │               └── infra (미정 / 잘 모르겠음)
+    │   │                   ├── email
+    │   │                   └── sms
+    │   │                       ├── AmazonSmsClient.java
+    │   │                       ├── SmsClient.java
+    │   │                       └── dto
+    │   └── resources
+    │       └── application.yml
