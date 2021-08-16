@@ -1,4 +1,22 @@
+# 프로젝트 구조
+    ├── main
+    │   └── java
+    │         └── com.flab.foodeats
+    │             ├── domain
+    │             ├── global
+    │             └── infra
 
+# 도메인 구조
+    ├── domain
+    │   └── member
+    │       ├── api            (controller)
+    │       ├── application    (service)
+    │       ├── domain         (entity / Enum)
+    │       ├── mapper         (mapper)
+    │       ├── dto            (dto)
+    │       └── exception      (errorcheck or erroradvice or errorcode)
+
+# 전체 구조
     ├── main
     │   ├── java
     │   │   └── com
@@ -24,12 +42,12 @@
     │   │               │   │       └── exception
     │   │               │   │
     │   │               │   ├── shop
-    │   │               │   │   ├── api            (controller)
-    │   │               │   │   ├── application    (service)
-    │   │               │   │   ├── domain         (entity / Enum)
-    │   │               │   │   ├── mapper         (mapper)
-    │   │               │   │   ├── dto            (dto)
-    │   │               │   │   └── exception      (errorcheck or erroradvice or errorcode)
+    │   │               │   │   ├── api            
+    │   │               │   │   ├── application    
+    │   │               │   │   ├── domain         
+    │   │               │   │   ├── mapper        
+    │   │               │   │   ├── dto            
+    │   │               │   │   └── exception      
     │   │               │   ├── search
     │   │               │   │   ├── api
     │   │               │   │   ├── application
@@ -37,15 +55,12 @@
     │   │               │   │   ├── mapper
     │   │               │   │   ├── dto
     │   │               │   │   └── exception
-    │   │               │   │
     │   │               │   ├── menu
     │   │               │   ├── order
-    │   │               │   │
-    │   │               │   │
-    │   │               │   └── **model (미정)**
-    │   │               │       ├── Address.java
-    │   │               │       ├── Email.java
-    │   │               │       └── Name.java
+    │   │               │   └── model (미정)
+    │   │               │       ├── user.java
+    │   │               │       ├── shop.java
+    │   │               │       └── search.java
     │   │               │
     │   │               ├── global
     │   │               │   ├── common
@@ -62,7 +77,7 @@
     │   │               │   │   └── exception
     │   │               │   └── util
     │   │               │
-    │   │               └── infra (미정 / 잘 모르겠음)
+    │   │               └── infra (미정 / 잘 모르겠음 뭐가 들어가야 할지)
     │   │                   ├── email
     │   │                   └── sms
     │   │                       ├── AmazonSmsClient.java
