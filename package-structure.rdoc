@@ -22,6 +22,7 @@
     │   │               │   │       ├── domain
     │   │               │   │       ├── mapper
     │   │               │   │       └── exception
+    │   │               │   │
     │   │               │   ├── shop
     │   │               │   │   ├── api            (controller)
     │   │               │   │   ├── application    (service)
@@ -36,6 +37,7 @@
     │   │               │   │   ├── mapper
     │   │               │   │   ├── dto
     │   │               │   │   └── exception
+    │   │               │   │
     │   │               │   ├── menu
     │   │               │   ├── order
     │   │               │   │
@@ -44,6 +46,7 @@
     │   │               │       ├── Address.java
     │   │               │       ├── Email.java
     │   │               │       └── Name.java
+    │   │               │
     │   │               ├── global
     │   │               │   ├── common
     │   │               │   │   ├── request
@@ -58,6 +61,7 @@
     │   │               │   │   ├── GlobalExceptionHandler.java
     │   │               │   │   └── exception
     │   │               │   └── util
+    │   │               │
     │   │               └── infra (미정 / 잘 모르겠음)
     │   │                   ├── email
     │   │                   └── sms
