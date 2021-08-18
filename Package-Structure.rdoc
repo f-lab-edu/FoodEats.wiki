@@ -11,10 +11,21 @@
     │   └── member
     │       ├── api            (controller)
     │       ├── application    (service)
-    │       ├── domain         (entity / Enum)
-    │       ├── mapper         (mapper)
-    │       ├── dto            (dto)
+    │       ├── mapper
+    │       ├── dto
+    │       ├── entity         (entity / Enum(공통적인) )
+    │       ├── common         
+    │       ├── dto            
     │       └── exception      (errorcheck or erroradvice or errorcode)
+
+    │   │               │   │   ├── api            
+    │   │               │   │   ├── application           
+    │   │               │   │   ├── mapper        
+    │   │               │   │   ├── dto
+    │   │               │   │   ├── entity
+    │   │               │   │   ├── common
+    │   │               │   │   ├── config            
+    │   │               │   │   └── exception 
 
 # 전체 구조
     ├── main
@@ -24,41 +35,32 @@
     │   │           └── foodeats
     │   │               ├── domain
     │   │               │   ├── user
-    │   │               │   │   ├── consumer
-    │   │               │   │   │   ├── api
-    │   │               │   │   │   ├── application
-    │   │               │   │   │   ├── entity
-    │   │               │   │   │   └── dto
-    │   │               │   │   ├── merchant
-    │   │               │   │   │   ├── api
-    │   │               │   │   │   ├── application
-    │   │               │   │   │   ├── entity
-    │   │               │   │   │   └── dto
-    │   │               │   │   ├── rider
-    │   │               │   │   │   ├── api
-    │   │               │   │   │   ├── application
-    │   │               │   │   │   ├── entity
-    │   │               │   │   │   └── dto
-    │   │               │   │   └── common
-    │   │               │   │       ├── entity
-    │   │               │   │       ├── domain
-    │   │               │   │       ├── mapper
-    │   │               │   │       └── exception
-    │   │               │   │
+    │   │               │   │   ├── api            
+    │   │               │   │   ├── application           
+    │   │               │   │   ├── mapper        
+    │   │               │   │   ├── dto
+    │   │               │   │   ├── entity
+    │   │               │   │   ├── common
+    │   │               │   │   ├── config            
+    │   │               │   │   └── exception 
     │   │               │   ├── shop
     │   │               │   │   ├── api            
-    │   │               │   │   ├── application    
-    │   │               │   │   ├── domain         
+    │   │               │   │   ├── application           
     │   │               │   │   ├── mapper        
-    │   │               │   │   ├── dto            
-    │   │               │   │   └── exception      
-    │   │               │   ├── search
-    │   │               │   │   ├── api
-    │   │               │   │   ├── application
-    │   │               │   │   ├── domain
-    │   │               │   │   ├── mapper
     │   │               │   │   ├── dto
-    │   │               │   │   └── exception
+    │   │               │   │   ├── entity
+    │   │               │   │   ├── common
+    │   │               │   │   ├── config            
+    │   │               │   │   └── exception   
+    │   │               │   ├── search
+    │   │               │   │   ├── api            
+    │   │               │   │   ├── application           
+    │   │               │   │   ├── mapper        
+    │   │               │   │   ├── dto
+    │   │               │   │   ├── entity
+    │   │               │   │   ├── common
+    │   │               │   │   ├── config            
+    │   │               │   │   └── exception 
     │   │               │   ├── menu
     │   │               │   ├── order
     │   │               │   └── model (미정)
