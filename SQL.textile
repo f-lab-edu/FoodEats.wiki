@@ -1,4 +1,5 @@
 CREATE TABLE `user_consumer_info` (
+int형 id
   `user_id` varchar(45) NOT NULL, 
   `password` varchar(100) DEFAULT NULL,
   `name` varchar(45) DEFAULT NULL,
@@ -6,6 +7,7 @@ CREATE TABLE `user_consumer_info` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE `user_merchant_info` (
+int형 id
   `user_id` varchar(45) NOT NULL,
   `password` varchar(100) DEFAULT NULL,
   `name` varchar(45) DEFAULT NULL,
@@ -13,6 +15,7 @@ CREATE TABLE `user_merchant_info` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE `user_rider_info` (
+int형 id (auto)
   `user_id` varchar(45) NOT NULL,
   `password` varchar(100) DEFAULT NULL,
   `name` varchar(45) DEFAULT NULL,
@@ -20,6 +23,8 @@ CREATE TABLE `user_rider_info` (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 
 CREATE TABLE `shop_essential_info` (
+
+
   `shop_id` int NOT NULL,
   `category` varchar(45) DEFAULT NULL,
   `brand` varchar(45) DEFAULT NULL,
